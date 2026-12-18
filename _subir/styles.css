@@ -1309,3 +1309,7 @@ body:not(.scrolled) .wa-float{opacity:0;transform:translateY(16px);pointer-event
   .fam-foto figcaption{padding:1.4rem 1.4rem 1.5rem;background:linear-gradient(165deg,#4A3C31,#33291F)}
 }
 .fam-img{background-position:center 30%}@media (max-width:768px){.fam-img{background-position:center 30%}}
+.caso-colega{display:flex;gap:.8rem;align-items:flex-start;margin-top:1.2rem;padding:1rem 1.1rem;border-left:2px solid var(--taupe);background:linear-gradient(90deg,rgba(201,173,132,.16),rgba(201,173,132,0));font-size:1rem;line-height:1.55;color:var(--text)}
+.caso-colega i{margin-top:.15rem;font-size:1.25rem;color:var(--bronze)}
+.caso-colega b{font-weight:700;color:var(--ink)}
+@media (max-width:768px){.caso-colega{text-align:left}}
