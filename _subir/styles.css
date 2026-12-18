@@ -1313,3 +1313,11 @@ body:not(.scrolled) .wa-float{opacity:0;transform:translateY(16px);pointer-event
 .caso-colega i{margin-top:.15rem;font-size:1.25rem;color:var(--bronze)}
 .caso-colega b{font-weight:700;color:var(--ink)}
 @media (max-width:768px){.caso-colega{text-align:left}}
+
+/* ===================== v43: H1 nuevo («Ninguna infracción de tránsito…») — más largo, no debe pisar la foto ===================== */
+.hero-h1{white-space:normal;text-wrap:balance}
+.hero-h1 span{text-wrap:balance}
+@media (min-width:1025px){
+  .hero-txt{container-type:inline-size;max-width:calc((100vw + 100%) / 2 - .92 * min(56vw,76svh) - 1rem)}  /* hasta ~8% dentro de la foto (zona del fundido) */
+  .hero-h1{font-size:max(2.6rem,min(5rem,7.5cqi))}   /* línea más larga ≈ 13,2em («Tu familia, un acuerdo justo.»): entra en una línea cuando hay ancho */
+}
