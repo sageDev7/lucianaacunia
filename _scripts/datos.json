@@ -1,0 +1,13 @@
+{
+  "sitio": "Dra. Luciana Acuña · Abogada",
+  "titulo_corto": "Dra. Luciana Acuña",
+  "responsable": "la Dra. Luciana Acuña",
+  "domicilio": "Zona Tribunales, Mar del Plata, Provincia de Buenos Aires",
+  "email": "lucianaacuna@yahoo.com.ar",
+  "telefono": "+54 9 223 589-3295",
+  "persona": "yo",
+  "formulario": true,
+  "btn": "btn-acc",
+  "theme_color": "#F3EDE4",
+  "css": {"fondo": "var(--bg)", "fondo_hero": "var(--bg-alt)", "texto_hero": "var(--ink)", "acento": "var(--bronze)", "muted": "var(--muted)", "titulos": "var(--head)"}
+}
