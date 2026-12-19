@@ -1335,3 +1335,23 @@ body:not(.scrolled) .wa-float{opacity:0;transform:translateY(16px);pointer-event
     background:linear-gradient(180deg,rgba(243,237,228,0) 0,rgba(243,237,228,.22) 22px,rgba(243,237,228,.55) 46px,rgba(243,237,228,.85) 70px,var(--bg) 92px)}
 }
 @media (max-width:768px) and (max-height:700px){.hero-in{padding-bottom:max(1.6rem,calc(env(safe-area-inset-bottom) + 1.1rem))}}
+/* v49: hero mobile con la foto ENTERA (como el OG): sin zoom, de la cabeza al blazer.
+   --ph = alto natural de la foto a todo el ancho (1086×1448 → 133,3vw). El texto arranca 3rem antes
+   de que termine la foto y la foto se funde sola en crema (máscara, sin capa encima).
+   En celulares altos entra en 100svh; en los bajos el hero se alarga lo justo. */
+@media (max-width:768px){
+  .hero{--ph:max(133.33vw,calc(100svh - 22rem));height:auto;min-height:100svh;background:var(--bg)}  /* en pantallas muy altas la foto crece (cover) para no dejar hueco sobre el texto */
+  .hero-foto{top:0;bottom:auto;left:0;right:0;height:var(--ph);background-size:cover;background-position:center top;
+    -webkit-mask-image:linear-gradient(180deg,#000 0,#000 72%,rgba(0,0,0,.85) 80%,rgba(0,0,0,.55) 88%,rgba(0,0,0,.22) 95%,transparent 100%);
+            mask-image:linear-gradient(180deg,#000 0,#000 72%,rgba(0,0,0,.85) 80%,rgba(0,0,0,.55) 88%,rgba(0,0,0,.22) 95%,transparent 100%)}
+  .hero-in{height:auto;min-height:100svh;padding-top:calc(var(--ph) - 3rem)}
+}
+/* tablet: 133vw de alto sería demasiado → foto a todo el ancho (la hamburguesa crema sigue sobre la foto), de la cabeza al collar */
+@media (min-width:561px) and (max-width:768px){
+  .hero{--ph:calc(100svh - 20rem)}
+  .hero-foto{background-size:cover}
+}
+/* v50: cabeza más centrada en mobile — en la foto la cabeza cae a la derecha; zoom 110% anclado a la derecha la corre ~5% a la izquierda sin dejar hueco */
+@media (max-width:560px){
+  .hero-foto{background-size:auto max(146.67vw,var(--ph));background-position:100% 0}
+}
